@@ -1,7 +1,7 @@
 # NEVER DIE IN VAIN - Japanese Translation (ja.po)
 msgid ""
 msgstr ""
-"Project-Id-Version: Never Die in Vain 0.7.13-alpha\n"
+"Project-Id-Version: Never Die in Vain 0.7.12-alpha\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -45978,19 +45978,8 @@ msgstr "A 降下スキップ    B 退出"
 
 #. interface
 #: scripts/vr_front.gd
-msgid "A  choose    TRIGGER  click    "
-msgstr "A  選択    トリガー  決定    "
-
-#. interface
-#: scripts/vr_front.gd
-msgid "TRIGGER or A  click    "
-msgstr "トリガー または A  決定    "
-
-#. interface
-#. Part of a longer text: joined to other words in the game.
-#: scripts/vr_front.gd
-msgid "L STICK  move    R STICK  scroll    B  back    BOTH STICKS CLICKED  recentre"
-msgstr "左スティック  移動    右スティック  スクロール    B  戻る    両スティック押込  位置リセット"
+msgid "TRIGGER or A  click    R STICK  scroll    B  back    BOTH STICKS CLICKED  recentre"
+msgstr "トリガー / A 決定    右スティック スクロール    B 戻る    両スティック同時押し 視点リセット"
 
 #. interface
 #: scripts/vr_front.gd
